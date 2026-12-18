@@ -1,64 +1,99 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Scientific Calculator</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<div class="calculator">
+    <!-- Mathematical background decorations -->
+    <div class="math-bg">
+        <span class="formula formula1">a² + b² = c²</span>
+        <span class="formula formula2">e = 2.718...</span>
+        <span class="formula formula3">π</span>
+        <span class="formula formula4">√</span>
+        <span class="formula formula5">sin²θ + cos²θ = 1</span>
+        <span class="formula formula6">x² + y²</span>
+        <span class="formula formula7">∫ f(x) dx</span>
 
-    <h2>Scientific Calculator</h2>
+        <div class="globe"></div>
+    </div>
 
-    <input type="text" id="display" placeholder="0" readonly>
+    <div class="calculator">
 
-    <div class="buttons">
+        <!-- Heading -->
+        <div class="heading">
+            <div class="atom">⚛</div>
 
-        <button onclick="clearDisplay()" class="clear">AC</button>
-        <button onclick="deleteLast()">DEL</button>
-        <button onclick="appendValue('(')">(</button>
-        <button onclick="appendValue(')')">)</button>
-        <button onclick="appendValue('/')">÷</button>
+            <div class="heading-text">
+                <h1>Scientific Calculator</h1>
+                <p>Calculate • Explore • Discover</p>
+            </div>
+        </div>
 
-        <button onclick="appendValue('sin(')">sin</button>
-        <button onclick="appendValue('cos(')">cos</button>
-        <button onclick="appendValue('tan(')">tan</button>
-        <button onclick="appendValue('sqrt(')">√</button>
-        <button onclick="appendValue('*')">×</button>
+        <!-- Display -->
+        <div class="display-container">
+            <input
+                type="text"
+                id="display"
+                placeholder="0"
+                readonly
+            >
+            <div class="display-hint">SCIENTIFIC MODE</div>
+        </div>
 
-        <button onclick="appendValue('log(')">log</button>
-        <button onclick="appendValue('ln(')">ln</button>
-        <button onclick="appendValue('^2')">x²</button>
-        <button onclick="appendValue('^')">xʸ</button>
-        <button onclick="appendValue('-')">−</button>
+        <!-- Calculator buttons -->
+        <div class="buttons">
 
-        <button onclick="appendValue('7')">7</button>
-        <button onclick="appendValue('8')">8</button>
-        <button onclick="appendValue('9')">9</button>
-        <button onclick="appendValue('%')">%</button>
-        <button onclick="appendValue('+')">+</button>
+            <button class="clear" onclick="clearDisplay()">AC</button>
+            <button class="delete" onclick="deleteLast()">DEL</button>
+            <button class="operator" onclick="appendValue('(')">(</button>
+            <button class="operator" onclick="appendValue(')')">)</button>
+            <button class="operator" onclick="appendValue('/')">÷</button>
 
-        <button onclick="appendValue('4')">4</button>
-        <button onclick="appendValue('5')">5</button>
-        <button onclick="appendValue('6')">6</button>
-        <button onclick="appendValue('!')">n!</button>
-        <button onclick="appendValue('.')">.</button>
+            <button class="scientific" onclick="appendValue('sin(')">sin</button>
+            <button class="scientific" onclick="appendValue('cos(')">cos</button>
+            <button class="scientific" onclick="appendValue('tan(')">tan</button>
+            <button class="scientific" onclick="appendValue('sqrt(')">√</button>
+            <button class="operator" onclick="appendValue('*')">×</button>
 
-        <button onclick="appendValue('1')">1</button>
-        <button onclick="appendValue('2')">2</button>
-        <button onclick="appendValue('3')">3</button>
-        <button onclick="appendValue('pi')">π</button>
-        <button onclick="appendValue('e')">e</button>
+            <button class="scientific" onclick="appendValue('log(')">log</button>
+            <button class="scientific" onclick="appendValue('ln(')">ln</button>
+            <button class="scientific" onclick="appendValue('^2')">x²</button>
+            <button class="scientific" onclick="appendValue('^')">xʸ</button>
+            <button class="operator" onclick="appendValue('-')">−</button>
 
-        <button onclick="appendValue('0')">0</button>
-        <button onclick="appendValue('00')">00</button>
-        <button onclick="calculate()" class="equal">=</button>
+            <button class="number" onclick="appendValue('7')">7</button>
+            <button class="number" onclick="appendValue('8')">8</button>
+            <button class="number" onclick="appendValue('9')">9</button>
+            <button class="scientific" onclick="appendValue('%')">%</button>
+            <button class="operator" onclick="appendValue('+')">+</button>
+
+            <button class="number" onclick="appendValue('4')">4</button>
+            <button class="number" onclick="appendValue('5')">5</button>
+            <button class="number" onclick="appendValue('6')">6</button>
+            <button class="scientific" onclick="appendValue('!')">n!</button>
+            <button class="number" onclick="appendValue('.')">.</button>
+
+            <button class="number" onclick="appendValue('1')">1</button>
+            <button class="number" onclick="appendValue('2')">2</button>
+            <button class="number" onclick="appendValue('3')">3</button>
+            <button class="scientific" onclick="appendValue('pi')">π</button>
+            <button class="scientific" onclick="appendValue('e')">e</button>
+
+            <button class="number zero" onclick="appendValue('0')">0</button>
+            <button class="number double-zero" onclick="appendValue('00')">00</button>
+            <button class="equal" onclick="calculate()">=</button>
+
+        </div>
 
     </div>
-</div>
 
-<script src="script.js"></script>
+    <script src="script.js"></script>
 
 </body>
 </html>
